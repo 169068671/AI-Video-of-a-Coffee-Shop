@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "vault": "咖啡馆AI视频",
+  "generated_at": "2026-07-20T00:00:00+08:00",
+  "policy": {
+    "max_edge": 1600,
+    "format": "JPEG",
+    "max_bytes": 2097152
+  },
+  "anchors": [
+    {
+      "source": "attachments/场景锚点/睿墨咖啡4K母版/A01_外立面日景_NanoBananaPro_4K.jpg",
+      "upload_anchor": "attachments/上传锚点/场景锚点/睿墨咖啡4K母版/A01_外立面日景_NanoBananaPro_4K_上传锚点.jpg",
+      "source_sha256": "b8baade9c326b6c48779facc62d65f2a950b2e0072fcbda4fcdc25d72631868c",
+      "upload_sha256": "7bddcdf45f7af7ca75c47a88208fffd5efb7ea75c77c3586449b77f23449047c",
+      "source_bytes": 9339070,
+      "upload_bytes": 235843,
+      "source_dimensions": [
+        5504,
+        3072
+      ],
+      "upload_dimensions": [
+        1600,
+        893
+      ]
+    },
+    {
+      "source": "attachments/场景锚点/睿墨咖啡4K母版/A02_外立面夜景_NanoBananaPro_4K.jpg",
+      "upload_anchor": "attachments/上传锚点/场景锚点/睿墨咖啡4K母版/A02_外立面夜景_NanoBananaPro_4K_上传锚点.jpg",
+      "source_sha256": "c1e7f80e1c4f381fc831927e55030d355e8e0978d63b4aa4177b5059177a46b4",
+      "upload_sha256": "893d8833e7ee9194a590cfe288cc595890decf6efaaf29a8da294735e5da3c18",
+      "source_bytes": 8632276,
+      "upload_bytes": 204360,
+      "source_dimensions": [
+        5504,
+        3072
+      ],
+      "upload_dimensions": [
+        1600,
+        893
+      ]
+    },
+    {
+      "source": "attachments/场景锚点/睿墨咖啡4K母版/A04_入店纵向全景_NanoBananaPro_4K.jpg",
+      "upload_anchor": "attachments/上传锚点/场景锚点/睿墨咖啡4K母版/A04_入店纵向全景_NanoBananaPro_4K_上传锚点.jpg",
+      "source_sha256": "6d3d35f421948618380077c4c17d370e1512c321a1eb767753108214c6bec0f0",
+      "upload_sha256": "a92c8bb9a1482e8deeba1aea5758a57c30fecc17af53be64512d269716182a35",
+      "source_bytes": 8661803,
+      "upload_bytes": 207319,
+      "source_dimensions": [
+        5504,
+        3072
+      ],
+      "upload_dimensions": [
+        1600,
+        893
+      ]
+    },
+    {
+      "source": "attachments/场景锚点/睿墨咖啡4K母版/A05_反向全景_NanoBananaPro_4K.jpg",
+      "upload_anchor": "attachments/上传锚点/场景锚点/睿墨咖啡4K母版/A05_反向全景_NanoBananaPro_4K_上传锚点.jpg",
+      "source_sha256": "4f748caeb8b7a962a37683c562301d1a11d80c3547d12a20ce14f7754451f93f",
+      "upload_sha256": "144a996143868bcdcff8c887a8b28387a454e268c06563229b05dd51585f2215",
+      "source_bytes": 8580806,
+      "upload_bytes": 216846,
+      "source_dimensions": [
+        5504,
+        3072
+      ],
+      "upload_dimensions": [
+        1600,
+        893
+      ]
+    },
+    {
+      "source": "attachments/场景锚点/睿墨咖啡4K母版/A06_吧台顾客视角_NanoBananaPro_4K.jpg",
+      "upload_anchor": "attachments/上传锚点/场景锚点/睿墨咖啡4K母版/A06_吧台顾客视角_NanoBananaPro_4K_上传锚点.jpg",
+      "source_sha256": "900a9a94eb790be76207778e65600850016c8db5fb910334a1d51d8076294074",
+      "upload_sha256": "0f7583b7504f5396b5d9898a73a6a228f104c2729bf93865dda1a41ee6ce26f4",
+      "source_bytes": 8757545,
+      "upload_bytes": 241685,
+      "source_dimensions": [
+        5504,
+        3072
+      ],
+      "upload_dimensions": [
+        1600,
+        893
+      ]
+    },
+    {
+      "source": "attachments/场景锚点/睿墨咖啡4K母版/A07_后场操作台_NanoBananaPro_4K.jpg",
+      "upload_anchor": "attachments/上传锚点/场景锚点/睿墨咖啡4K母版/A07_后场操作台_NanoBananaPro_4K_上传锚点.jpg",
+      "source_sha256": "4e51add1a08c6a1cbab82743fbbf81cfc15fde950b216e1b427a694a551c4223",
+      "upload_sha256": "2a2ce8c0586bd0c3a7aea6da46875cc5e898faa7dfeadd287a15bb5cdee0d92e",
+      "source_bytes": 8250635,
+      "upload_bytes": 202701,
+      "source_dimensions": [
+        5504,
+        3072
+      ],
+      "upload_dimensions": [
+        1600,
+        893
+      ]
+    },
+    {
+      "source": "attachments/场景锚点/睿墨咖啡4K母版/A08_休闲散座区_NanoBananaPro_4K.jpg",
+      "upload_anchor": "attachments/上传锚点/场景锚点/睿墨咖啡4K母版/A08_休闲散座区_NanoBananaPro_4K_上传锚点.jpg",
+      "source_sha256": "eeabb1c87630ac3f586e50d9c41690fcf702ab300de728d42702e7ac675dab46",
+      "upload_sha256": "962be507a41316ab6ebd91aa6a0d76bb373b74cbd04fc2f67492b6456a044343",
+      "source_bytes": 8607841,
+      "upload_bytes": 221369,
+      "source_dimensions": [
+        5504,
+        3072
+      ],
+      "upload_dimensions": [
+        1600,
+        893
+      ]
+    },
+    {
+      "source": "attachments/场景锚点/睿墨咖啡4K母版/A09_靠窗卡座_NanoBananaPro_4K.jpg",
+      "upload_anchor": "attachments/上传锚点/场景锚点/睿墨咖啡4K母版/A09_靠窗卡座_NanoBananaPro_4K_上传锚点.jpg",
+      "source_sha256": "9f45ad62bb63f023fa9f884f6ccabe7b0acca465de37b0f0ab05a7cb8d67c37f",
+      "upload_sha256": "727c34a0839c35fc93055d8986323e470713ccbc5d33cbddc82fd97d5b591367",
+      "source_bytes": 7974985,
+      "upload_bytes": 192663,
+      "source_dimensions": [
+        5504,
+        3072
+      ],
+      "upload_dimensions": [
+        1600,
+        893
+      ]
+    },
+    {
+      "source": "attachments/场景锚点/睿墨咖啡4K母版/A10_品牌氛围角_NanoBananaPro_4K.jpg",
+      "upload_anchor": "attachments/上传锚点/场景锚点/睿墨咖啡4K母版/A10_品牌氛围角_NanoBananaPro_4K_上传锚点.jpg",
+      "source_sha256": "a459cfa2377bc27c6a4fe84a9577e8060817c812e74846957998b740f82e59ea",
+      "upload_sha256": "84f9230e2114d081ab23c72897ece7d75773926c5157251d1c28a85c17b2eeae",
+      "source_bytes": 7857917,
+      "upload_bytes": 181628,
+      "source_dimensions": [
+        5504,
+        3072
+      ],
+      "upload_dimensions": [
+        1600,
+        893
+      ]
+    },
+    {
+      "source": "attachments/场景锚点/睿墨咖啡4K母版/A11_咖啡机英雄特写_NanoBananaPro_4K.jpg",
+      "upload_anchor": "attachments/上传锚点/场景锚点/睿墨咖啡4K母版/A11_咖啡机英雄特写_NanoBananaPro_4K_上传锚点.jpg",
+      "source_sha256": "20b7ce5867b6d7218d53e02333b3dc8a8bdc57f5017e51236cefd5577fc8f0d6",
+      "upload_sha256": "2f256979cb1006626707b4e8d113682a7b766328f7b4e84c5391ea40ba34becc",
+      "source_bytes": 7954580,
+      "upload_bytes": 201430,
+      "source_dimensions": [
+        5504,
+        3072
+      ],
+      "upload_dimensions": [
+        1600,
+        893
+      ]
+    },
+    {
+      "source": "attachments/场景锚点/睿墨咖啡4K母版/A12_磨豆手冲操作台_NanoBananaPro_4K.jpg",
+      "upload_anchor": "attachments/上传锚点/场景锚点/睿墨咖啡4K母版/A12_磨豆手冲操作台_NanoBananaPro_4K_上传锚点.jpg",
+      "source_sha256": "593c27daa0468839f8c6d62a13fbafe1f1b0dc94fa308da8727e8a5b485a3e5b",
+      "upload_sha256": "593456bc2e5df39cad805fe1d3036e1f943c4a7896e3fb61fb81eb132b4fa1a7",
+      "source_bytes": 8349534,
+      "upload_bytes": 216789,
+      "source_dimensions": [
+        5504,
+        3072
+      ],
+      "upload_dimensions": [
+        1600,
+        893
+      ]
+    }
+  ]
+}
