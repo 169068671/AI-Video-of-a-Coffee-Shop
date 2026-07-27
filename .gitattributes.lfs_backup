@@ -1,0 +1,3 @@
+
+# 小体积上传锚点使用普通 Git，不进入 LFS
+attachments/上传锚点/** -filter -diff -merge -text
