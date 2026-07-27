@@ -28,9 +28,38 @@ LOCAL_ANCHOR_DIRS = (
 UPLOAD_ANCHOR_SUFFIXES = {".jpg", ".jpeg", ".png", ".webp"}
 MAX_UPLOAD_ANCHOR_BYTES = 2 * 1024 * 1024
 
+# 确保 Git LFS、gh 等 Homebrew 工具在 PATH 中可被找到（macOS GUI 应用 PATH 不包含 Homebrew）
+EXTRA_PATHS = [
+    "/opt/homebrew/bin",   # Apple Silicon Mac
+    "/usr/local/bin",      # Intel Mac
+    "/opt/homebrew/sbin",
+    "/usr/local/sbin",
+]
+
+
 
 class SyncError(RuntimeError):
     pass
+
+
+def _augment_path(env: dict[str, str]) -> None:
+    """确保 PATH 包含 Homebrew 等常见路径，避免 GUI 应用下找不到 git-lfs、gh 等工具。"""
+    existing = env.get("PATH", "").split(":")
+    added = [p for p in EXTRA_PATHS if p and p not in existing and Path(p).is_dir()]
+    if added:
+        env["PATH"] = ":".join(added + existing)
+
+
+def _which_in_path(cmd: str) -> str | None:
+    """在增强后的 PATH 中查找命令。"""
+    env = os.environ.copy()
+    _augment_path(env)
+    for d in env.get("PATH", "").split(":"):
+        if not d: continue
+        p = Path(d) / cmd
+        if p.is_file() and __import__("os").access(str(p), os.X_OK):
+            return str(p)
+    return None
 
 
 def run(
@@ -104,7 +133,7 @@ def ensure_lfs(vault: Path) -> dict[str, object]:
     }
     if not enabled:
         return info
-    if shutil.which("git-lfs") is None:
+    if _which_in_path("git-lfs") is None:
         raise SyncError(
             "仓库启用了 Git LFS（音频/视频/图片大文件），但本机未安装 git-lfs。\n"
             "请先执行：brew install git-lfs && git lfs install"
@@ -120,7 +149,7 @@ def ensure_lfs(vault: Path) -> dict[str, object]:
 def lfs_summary(vault: Path) -> dict[str, object]:
     summary: dict[str, object] = {
         "enabled": lfs_enabled(vault),
-        "installed": shutil.which("git-lfs") is not None,
+        "installed": _which_in_path("git-lfs") is not None,
         "tracked_count": 0,
         "pending_pointer_files": 0,
     }
